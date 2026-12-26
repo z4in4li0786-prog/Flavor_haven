@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorHaven | Our Menu</title>
+    <link rel="stylesheet" href="menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-crown"></i></div>
+                <span class="logo-text">FLAVOR<span>HAVEN</span></span>
+            </a>
+            <div class="nav-links">
+                <div class="nav-left">
+                    <a href="index.html">Home</a>
+                    <a href="menu.html" class="active">Menu</a>
+                    <a href="#" class="cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+                <div class="nav-right">
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="menu-hero">
+        <div class="menu-hero-overlay"></div>
+        <div class="menu-hero-content">
+            <span class="hero-badge">FLAVORS FOR EVERY CRAVING</span>
+            <h1>Discover Our <span class="highlight">Signature</span> Menu</h1>
+            <p>Each dish is crafted with passion, using the freshest ingredients from local farms</p>
+        </div>
+    </section>
+
+    <section class="category-tabs">
+        <div class="tabs-container">
+            <button class="tab-btn active" data-category="all">All Dishes</button>
+            <button class="tab-btn" data-category="starters">Starters</button>
+            <button class="tab-btn" data-category="mains">Main Course</button>
+            <button class="tab-btn" data-category="seafood">Seafood</button>
+            <button class="tab-btn" data-category="desserts">Desserts</button>
+            <button class="tab-btn" data-category="drinks">Drinks</button>
+        </div>
+    </section>
+
+    <section class="menu-grid-section">
+        <div class="menu-grid" id="menuGrid">
+            
+            <!-- ========== STARTERS (3 items) ========== -->
+            <div class="menu-card" data-category="starters">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop" alt="Bruschetta">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Truffle Bruschetta</h3>
+                        <span class="menu-price">$9.99</span>
+                    </div>
+                    <p>Toasted artisan bread, truffle oil, fresh tomatoes, basil, balsamic glaze</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Starters</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="starters">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=400&h=300&fit=crop" alt="Calamari">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Crispy Calamari</h3>
+                        <span class="menu-price">$11.99</span>
+                    </div>
+                    <p>Lightly fried calamari, served with spicy marinara and lemon aioli</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Starters</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="starters">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Garlic Bread">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Cheesy Garlic Bread</h3>
+                        <span class="menu-price">$6.99</span>
+                    </div>
+                    <p>Toasted baguette with garlic butter, mozzarella, and herbs</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Starters</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== MAIN COURSE (4 items) ========== -->
+            <div class="menu-card" data-category="mains">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400&h=300&fit=crop" alt="Margherita Pizza">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Margherita Pizza</h3>
+                        <span class="menu-price">$12.99</span>
+                    </div>
+                    <p>San Marzano tomatoes, fresh mozzarella, basil, extra virgin olive oil</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Main Course</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="mains">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Wagyu Burger">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Wagyu Beef Burger</h3>
+                        <span class="menu-price">$18.99</span>
+                    </div>
+                    <p>Japanese wagyu, truffle aioli, aged cheddar, caramelized onions</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Main Course</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="mains">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=300&fit=crop" alt="Sushi Platter">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Premium Sushi Platter</h3>
+                        <span class="menu-price">$32.99</span>
+                    </div>
+                    <p>Fresh salmon, tuna, yellowtail, avocado, wasabi, ginger</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Main Course</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="mains">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" alt="Chicken Tikka Masala">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Chicken Tikka Masala</h3>
+                        <span class="menu-price">$14.99</span>
+                    </div>
+                    <p>Tender chicken in creamy spiced tomato sauce, served with basmati rice</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Main Course</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== SEAFOOD (3 items) ========== -->
+            <div class="menu-card" data-category="seafood">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&h=300&fit=crop" alt="Grilled Salmon">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Miso Glazed Salmon</h3>
+                        <span class="menu-price">$24.99</span>
+                    </div>
+                    <p>Atlantic salmon, miso glaze, sesame seeds, wasabi puree</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Seafood</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="seafood">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=400&h=300&fit=crop" alt="Grilled Shrimp">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Garlic Butter Shrimp</h3>
+                        <span class="menu-price">$19.99</span>
+                    </div>
+                    <p>Succulent shrimp sautéed in garlic butter sauce, served with lemon</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Seafood</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="seafood">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=400&h=300&fit=crop" alt="Lobster">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Butter Lobster Tail</h3>
+                        <span class="menu-price">$34.99</span>
+                    </div>
+                    <p>Grilled lobster tail served with drawn butter and lemon wedge</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Seafood</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== DESSERTS (3 items) ========== -->
+            <div class="menu-card" data-category="desserts">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Chocolate Cake">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Molten Chocolate Cake</h3>
+                        <span class="menu-price">$7.99</span>
+                    </div>
+                    <p>Warm chocolate cake with liquid center, vanilla ice cream</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Desserts</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="desserts">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop" alt="Cheesecake">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>New York Cheesecake</h3>
+                        <span class="menu-price">$6.99</span>
+                    </div>
+                    <p>Creamy cheesecake with berry compote and whipped cream</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Desserts</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="desserts">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop" alt="Tiramisu">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Tiramisu</h3>
+                        <span class="menu-price">$5.99</span>
+                    </div>
+                    <p>Classic Italian dessert with coffee-soaked ladyfingers and mascarpone</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Desserts</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== DRINKS (3 items) ========== -->
+            <div class="menu-card" data-category="drinks">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Espresso">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Italian Espresso</h3>
+                        <span class="menu-price">$3.99</span>
+                    </div>
+                    <p>Rich, bold espresso shot from Italian roasted beans</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Drinks</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="drinks">
+                <div class="menu-card-image">
+                    <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&h=300&fit=crop" alt="Mojito">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Signature Mojito</h3>
+                        <span class="menu-price">$8.99</span>
+                    </div>
+                    <p>Fresh mint, lime, rum, soda water, and a touch of sugar</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Drinks</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="drinks">
+                <div class="menu-card-image">
+                    <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?w=400&h=300&fit=crop" alt="Iced Caramel Latte">
+                    <div class="menu-card-overlay">
+                        <button class="quick-add"><i class="fas fa-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card-info">
+                    <div class="menu-card-header">
+                        <h3>Iced Caramel Latte</h3>
+                        <span class="menu-price">$4.99</span>
+                    </div>
+                    <p>Espresso, milk, caramel syrup over ice, topped with whipped cream</p>
+                    <div class="menu-card-footer">
+                        <span class="category-badge">Drinks</span>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="offer-banner">
+        <div class="offer-content">
+            <i class="fas fa-gift"></i>
+            <div>
+                <h3>Weekend Special</h3>
+                <p>Buy any 2 main courses and get a free dessert</p>
+            </div>
+            <button class="offer-btn">Order Now →</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><i class="fas fa-crown"></i><span>FLAVORHAVEN</span></div>
+                <p>Crafting unforgettable dining experiences since 2024.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Delivery Info</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Gourmet Street, NY</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-clock"></i> Daily: 11AM - 11PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavorHaven. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+</html>

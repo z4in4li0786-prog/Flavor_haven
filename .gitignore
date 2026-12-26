@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Archives & large artifacts
+flavor_haven.zip
+*.zip
+*.tar.gz
+
+# Logs & OS files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
