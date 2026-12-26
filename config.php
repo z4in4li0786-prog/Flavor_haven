@@ -1,4 +1,26 @@
 <?php
+$envFile = __DIR__ . '/.env';
+if (is_file($envFile)) {
+    $envLines = file($envFile, FILE_IGNORE_NEW_LINES);
+    foreach ($envLines as $envLine) {
+        $envLine = trim($envLine);
+        if ($envLine === '' || str_starts_with($envLine, '#')) {
+            continue;
+        }
+
+        $separatorPosition = strpos($envLine, '=');
+        if ($separatorPosition === false) {
+            continue;
+        }
+
+        $key = trim(substr($envLine, 0, $separatorPosition));
+        $value = trim(substr($envLine, $separatorPosition + 1));
+        if ($key !== '' && getenv($key) === false) {
+            putenv("$key=$value");
+        }
+    }
+}
+
 // Set headers to allow API requests from your frontend
 header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
